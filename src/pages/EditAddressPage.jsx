@@ -41,7 +41,7 @@ export default function EditAddressPage() {
     setError('');
     try {
       await updateAddress(id, address.trim());
-      navigate('/');
+      navigate('/Intern-Task-01');
     } catch (err) {
       setError(err.response?.data?.message || 'Failed to update address.');
     } finally {
@@ -66,7 +66,7 @@ export default function EditAddressPage() {
         <button
           className="btn btn-gray"
           style={{ marginBottom: '16px', fontSize: '13px' }}
-          onClick={() => navigate('/')}
+          onClick={() => navigate('/Intern-Task-01')}
         >
           ← Back
         </button>
@@ -102,7 +102,7 @@ export default function EditAddressPage() {
       <div style={{ display: 'flex', gap: '10px', marginTop: '24px' }}>
         <button
           className="btn btn-gray"
-          onClick={() => navigate('/')}
+          onClick={() => navigate('/Intern-Task-01')}
           disabled={saving}
           style={{ flex: 1 }}
         >

@@ -5,7 +5,7 @@ import EditAddressPage from './pages/EditAddressPage';
 function App() {
   return (
     <Routes>
-      <Route path="/"                 element={<UserTable />} />
+      <Route path="/Intern-Task-01"                 element={<UserTable />} />
       <Route path="/edit-address/:id" element={<EditAddressPage />} />
     </Routes>
   );
